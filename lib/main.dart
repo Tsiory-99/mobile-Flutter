@@ -17,7 +17,8 @@ class MyApp extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              SvgPicture.asset("assets/img/Logo.svg"),
+              SvgPicture.asset("assets/img/Logo.svg", color: Colors.blue),
+
               Text(
                 "My Gallery 2026",
                 style: TextStyle(
